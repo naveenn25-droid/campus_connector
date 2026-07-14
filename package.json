@@ -1,0 +1,17 @@
+{
+  "name": "campus-connector",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npx.cmd concurrently \"npm.cmd run dev -w backend\" \"npm.cmd run dev -w frontend\"",
+    "dev:backend": "npm.cmd run dev -w backend",
+    "dev:frontend": "npm.cmd run dev -w frontend",
+    "build": "npm.cmd run build -w backend && npm.cmd run build -w frontend"
+  },
+  "dependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}

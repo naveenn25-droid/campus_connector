@@ -1,0 +1,11 @@
+Campus Connector — Sample Notes
+
+Title: Computer Architecture & Organization
+
+This is a seeded sample content body created during first initialization.
+It exists so the platform never looks empty.
+
+Topics snapshot:
+- Key concepts
+- Quick examples
+- Practice questions
